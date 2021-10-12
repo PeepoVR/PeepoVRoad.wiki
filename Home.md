@@ -27,11 +27,11 @@
 * Coches conducidos por peepos: Si te chocas se acaba la partida
 * Peepos corriendo.
 * Coleccionables
-* * Peepo dorado tienes que recoger 3 para desbloquear un nuevo nivel.
-* * Monedas.
+	* Peepo dorado tienes que recoger 3 para desbloquear un nuevo nivel.
+	* Monedas.
 * Menús (Selección de nivel)
-* * No se podrá acceder a los niveles bloqueados.
-* * Se guarda el progreso
+	* No se podrá acceder a los niveles bloqueados.
+	* Se guarda el progreso
 
 
 
@@ -43,21 +43,21 @@ Peepo ya tiene el carné de conducir, momento PeepoDrive. Completa el nivel en e
 
 # Niveles
 * Nivel 1: Obstáculos coches.
-*  * Recoge el número de monedas para desbloquear el nivel 2.
+	* Recoge el número de monedas para desbloquear el nivel 2.
 * Nivel 2: Estas dentro de un coche, obstáculos son peepos, tienes que evitarlos o pierdes.
-*  * Recoge peepos dorados para desbloquear el nivel 3.
+	* Recoge peepos dorados para desbloquear el nivel 3.
 * Nivel 3: Cambian los papeles, ahora tu llevas un coche y tienes que llevarte a los peepos por delante para ganar, si te chocas con los obstáculos pierdes.
-*  * Se te cronometrara en tiempo y competirás contra ti mismo.
+	* Se te cronometrara en tiempo y competirás contra ti mismo.
 
 # Planificación
 * Diseño de niveles
 	* Nivel1[Ismael y Kitos]
-* * Nivel2[Ismael y Kitos]
-* * Nivel3
+	* Nivel2[Ismael y Kitos]
+	* Nivel3
 * Animaciones
 * Personaje
-* * Movimiento [Jonathan]
-* * Interacción [Jonathan]
+	* Movimiento [Jonathan]
+	* Interacción [Jonathan]
 * Obstáculos (Generación, movimiento y colisiones) [Moisés]
 * Conducir [Daniel]
 * Audio (Música y efectos) [Gaspar]
