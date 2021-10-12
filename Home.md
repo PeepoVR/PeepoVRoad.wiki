@@ -51,7 +51,7 @@ Peepo ya tiene el carné de conducir, momento PeepoDrive. Completa el nivel en e
 
 # Planificación
 * Diseño de niveles
-** Nivel1[Ismael y Kitos]
+	* Nivel1[Ismael y Kitos]
 * * Nivel2[Ismael y Kitos]
 * * Nivel3
 * Animaciones
