@@ -65,4 +65,7 @@ Peepo ya tiene el carné de conducir, momento PeepoDrive. Completa el nivel en e
 * UI + Menús [Gaspar]
 * Guión + Historia + Diálogos [Ismael y Kitos]
 
-
+#Diseño
+Estilo lowpoly
+![Crossy Road](https://media.pocketgamer.com/artwork/na-23983-1629479799/crossy-road-ios-1010.jpg)
+![Calle Low Poly](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/ef5fd295-29e3-4dd7-8ee9-3654979b7667.webp)
