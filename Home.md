@@ -49,9 +49,9 @@ Peepo ya tiene el carné de conducir, momento PeepoDrive. Completa el nivel en e
 * Nivel 3: Cambian los papeles, ahora tu llevas un coche y tienes que llevarte a los peepos por delante para ganar, si te chocas con los obstáculos pierdes.
 *  * Se te cronometrara en tiempo y competirás contra ti mismo.
 
-## Planificación
+# Planificación
 * Diseño de niveles
-* * Nivel1[Ismael y Kitos]
+** Nivel1[Ismael y Kitos]
 * * Nivel2[Ismael y Kitos]
 * * Nivel3
 * Animaciones
