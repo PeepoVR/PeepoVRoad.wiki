@@ -1,6 +1,6 @@
 En el segundo y tercer nivel el personaje conducirá un coche por calles en las que aparecerán peepos que cruzarán la carretera y el jugador tendrá que esquivarlo, o no...
 
-Para esto hemos implementado la lógica de conducción de un coche genérico (con dirección delatera) en el archivo [CarDriving.cs](../../tree/main/PeepoVRoad/Assets/Scripts/CarDriving.cs). El jugador configurado para la conducción se ha añadido a un prefab ([CarPlayer.prefab](../../tree/main/PeepoVRoad/Assets/GamePrefabs/CarPlayer.prefab)). Ahora cada vez que queramos un nivel con conducción solo tenemos que añadir el prefab y configurar la conducción, indicando la velocidad máxima del coche, el angulo de giro máximo de la dirección, el modelo del coche que se mostrará en el juego, y la posición de los ejes del coche en el modelo.
+Para esto hemos implementado la lógica de conducción de un coche genérico (con dirección delatera) en el archivo [CarDriving.cs](../tree/main/PeepoVRoad/Assets/Scripts/CarDriving.cs). El jugador configurado para la conducción se ha añadido a un prefab ([CarPlayer.prefab](../tree/main/PeepoVRoad/Assets/GamePrefabs/CarPlayer.prefab)). Ahora cada vez que queramos un nivel con conducción solo tenemos que añadir el prefab y configurar la conducción, indicando la velocidad máxima del coche, el angulo de giro máximo de la dirección, el modelo del coche que se mostrará en el juego, y la posición de los ejes del coche en el modelo.
 
 # Controles
 Para girar se usa el joystick izquierdo del mando, pudiendo regular cuanto quiere girar el jugador.
