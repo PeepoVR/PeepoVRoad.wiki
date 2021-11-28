@@ -7,7 +7,7 @@
 * Daniel Pérez Prádanos
 * Marcos Caraduje Martínez
 
-# Controles
+# Controles 
 
 ## Caminando
 * **Moverse:** Joystick izquierdo
@@ -16,6 +16,16 @@
 * **Girar:** Joystick izquierdo
 * **Acelerar:** Controlador derecho botón B
 * **Frenar:** Controlador derecho botón A
+
+# Controles Oculus
+## Caminando
+* **Moverse:** Joystick izquierdo
+* **Saltar:** Controlador derecho botón A
+* **Agarrar objecto:** Gatillos laterales
+## Coche
+* **Girar:** Joystick izquierdo
+* **Acelerar:** Gatillos lateral derecho
+* **Frenar:** Controlador lateral izquierdo
 
 # Cámaras
 * Cámara en 1ª persona.
