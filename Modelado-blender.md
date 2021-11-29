@@ -9,7 +9,7 @@ También de han configurado los tres espejos retrovisores para que se vea el ref
 
 # Peepo
 Se ha modelado un Peepo en Blender, para varias instancias de este por los niveles 2 y 3, cruzando la carretera por la que conduce el jugador. Estos son los que tendrá que esquivar, o atropellar el jugador.
-![Peepo](https://unioviedo-my.sharepoint.com/personal/uo269984_uniovi_es/Documents/RAA/FotosPeepoVR/Peepo1.jpg)
+![Peepo](https://unioviedo-my.sharepoint.com/personal/uo269984_uniovi_es/Documents/RAA/FotosPeepoVR/Peepo.jpg)
 
 Se ha rigeado el Peepo usando el pesado automático de Blender. Después se han hecho algunos ajustes para adaptar algunas partes que no habían quedado bien.
 
