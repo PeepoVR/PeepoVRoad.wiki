@@ -10,5 +10,5 @@
 * Kitos: Retoques y detalles del nivel 1, y nivel 2.
 * Moises: Generación y destrucción de coches y barcos. Eliminar al jugador al chocar con coches o entrar en el agua.
 * Gaspar: Menú del juego con foto del nivel. Sonidos de objetos en el nivel1 y musica de fondo. Efectos de postprocesado.
-* Jonathan: Moviviento infinito de las nubes. Actualizada versión de Oculus. Monedas que se cogen después de tenerlas un rato en la mano. Intento de añadir la conducción.
-* Daniel: Modelado del PeepoCar, y modelado y animación del Peepo. Retrovisores del PeepoCar que reflejan y giro del volante con la dirección.
+* Jonathan: Moviviento infinito de las nubes. Actualizada versión de Oculus. Monedas que se cogen después de tenerlas un rato en la mano. Intento de añadir la conducción a Oculus.
+* Daniel: Modelado del PeepoCar, y modelado y animación del Peepo. Retrovisores del PeepoCar que reflejan y giro del volante con la dirección. Intento de añadir la conducción a Oculus.
