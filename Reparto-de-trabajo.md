@@ -1,11 +1,11 @@
-# Sprint 1
+# Sprint 2
 * Isma: Nivel 1.
 * Kitos: Nivel 1.
 * Moises: Generación de coches que se mueven por la carretera.
 * Gaspar: Menú del juego.
 * Jonathan: Versión de oculus, agarrando monedas.
 * Daniel: Conducción del coche con teclado y mando. Modelado de PeepoCoin y Tunel.
-# Sprint 2
+# Sprint 3
 * Isma: Retoques en el nivel 1, interacción con el examinador para pasar de nivel. Nivel 2 acabado.
 * Kitos: Retoques y detalles del nivel 1, y nivel 2.
 * Moises: Generación y destrucción de coches y barcos. Eliminar al jugador al chocar con coches o entrar en el agua.
