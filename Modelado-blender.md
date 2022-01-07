@@ -2,6 +2,7 @@ Todos los proyectos de blender usados para crear los assets propios se pueden en
 # Peepocar
 Se ha modelado un coche low polly para que conduzca el jugador en su examen de conducir.
 Además se ha añadido en Unity el giro del volante del modelo según el input de la dirección del coche del jugador.
+
 [Time lapse del modelado del PeepoCar](https://www.youtube.com/watch?v=2uw45NmicWY)
 ![PeepoCar](img/Modelado-blender/PeepoCar1.jpg)
 
