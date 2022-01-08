@@ -18,6 +18,18 @@ A continuación, encontramos el lago por el que navegan barcas que debemos aprov
 
 Finalmente, tendremos que cruzar la última carretera para llegar hasta el examinador que nos espera con el PeepoCar y pasar al nivel 2.
 
-
+## Diálogos y NPCs
+### Madre
+El primer NPC que te encuentras es tu madre, la cual te dice que debes conseguir peepoCoins para pagar al examinador, al igual que el resto de dialogos este solo es visible cuando estas a una determinada distancia del NPC.
+![PeepoMadre](img/NPC/madre.PNG)
+### Examinador
+Es el último NPC del Nivel 1, es el más importante también pues si no hablas con el no podrás acceder al nivel 2. Como está muy basado solo trabja si le pagas bien, asi que te pide que le traigas 5 peepoCoins, en el Nivel hay 9 asi que no debería de haber ningún problema si no consigues localizarlas todas.
+![PeepoExaminador](img/NPC/examinador.PNG)
+### PeepoChilds
+Están por todo el mapa, son peepos que les gusta jugar y por eso están en el parque o jugando con su pelota.
+![PeepoChild](img/NPC/peepoChild.PNG)
+### PeepoClown
+Son peepos muy caóticos y graciosos, pero en el nivel 1 esta un poco triste por una mala inversión en NFTs... :(
+![PeepoClown](img/NPC/peepoClown.PNG)
 
 
