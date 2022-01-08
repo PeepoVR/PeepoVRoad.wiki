@@ -11,6 +11,7 @@ Se ha modelado un Peepo en Blender, para añadir varias instancias de este por t
 ![Peepo](img/Modelado-blender/Peepo1.jpg)
 
 Se han creado complementos al Peepo base para crear distintas versiones de este. Tenemos la versión de Peepo Niño con un gorrocóptero en la cabeza, otra de Peepo Clown con el pelo y nariz de payaso, y otra de Peepo Basado fumando un puro con traje.
+![Versiones de Peepos](img/Modelado-blender/Peepos.jpg)
 
 ## Animación
 Se ha rigeado el Peepo usando el pesado automático de Blender. Después se han hecho algunos ajustes para adaptar algunas partes que no habían quedado bien.

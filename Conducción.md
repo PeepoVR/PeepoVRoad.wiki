@@ -16,10 +16,11 @@ Para que el coche se sienta un poco mas real se ha implementado una aceleración
 Para gestionar las colisiones con los objetos del entono y la gravedad se ha usado un "RigidBody" con coliders personalizados para de coche. Ya que, un Character Controller está pensado para un personaje, y el Capsule Colider que usa por defecto no se puede adaptar a un coche.
 
 El colider principal del coche es un Mesh Colider con una mesh con muy pocos vértices que recubre el PeepoCar excepto en las ruedas. Para estas últimas se han usado cuatro Mesh Colliders independientes. Con todos estos coliders se consigue simular las cuatro ruedas a la hora de pasar por baches y bordillos, para notar como se levanta el PeepoCar de cada una de las ruedas. Para esto no se ha podido usan un único Mesh Collider porque para que funcione con el Rigidbody del PeepoCar tendría que estar en modo Convex, lo que eliminaría la zona del suelo del coche más elevada entre las ruedas, comportándose como una única rueda.
+![Colliders del PeepoCar](img/Conduccion/CarColiders.jpg)
 
 # Retrovisores
 Se han configurado los tres espejos retrovisores para que se vea el reflejo. Esto se ha implementado con tres cámaras posicionadas en los espejos, y un una Render Texture asociada a cada cámara. Estas render textures se han aplicado en el material del espejo, consiguiendo este resultado:
-![Reflejo retrovisores](img/Modelado-blender/ReflejoRetrovisores.jpg)
+![Reflejo retrovisores](img/Conduccion/ReflejoRetrovisores.jpg)
 
 # Sonido
 Se han añadido los tres sonidos más característicos de un coche al PeepoCar, acelerar, frenar y el motor en ralentí. Cuando se acelera o se frena, ya sea yendo hacia delante o hacia atrás, se oyen los sonidos correspondientes (acelerador o freno). Cuando no se esta acelerando ni frenando se escucha el motor en ralentí.
