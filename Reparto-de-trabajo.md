@@ -1,17 +1,18 @@
 # Sprint 2
 * Isma: Nivel 1.
 * Kitos: Nivel 1.
-* Moises: Generación de coches que se mueven por la carretera.
+* Moisés: Generación de coches que se mueven por la carretera.
 * Gaspar: Menú del juego.
 * Jonathan: Versión de oculus, agarrando monedas.
 * Daniel: Conducción del coche con teclado y mando. Modelado de PeepoCoin y Tunel.
 # Sprint 3
 * Isma: Retoques en el nivel 1, interacción con el examinador para pasar de nivel. Nivel 2 acabado.
 * Kitos: Retoques y detalles del nivel 1, y nivel 2.
-* Moises: Generación y destrucción de coches y barcos. Eliminar al jugador al chocar con coches o entrar en el agua.
+* Moisés: Generación y destrucción de coches y barcos. Eliminar al jugador al chocar con coches o entrar en el agua.
 * Gaspar: Menú del juego con foto del nivel. Sonidos de objetos en el nivel1 y musica de fondo. Efectos de postprocesado.
 * Jonathan: Moviviento infinito de las nubes. Actualizada versión de Oculus. Monedas que se cogen después de tenerlas un rato en la mano. Intento de añadir la conducción a Oculus.
 * Daniel: Modelado del PeepoCar, y modelado y animación del Peepo. Retrovisores del PeepoCar que reflejan y giro del volante con la dirección. Intento de añadir la conducción a Oculus.
 # Sprint 4
 * Isma: Diálogos del nivel 1, interacción con el examinador, optimización del nivel 2 y retoques visuales.
 * Kitos: Retoques visuales en el nivel 1 y 2.
+* Moisés: Movimiento de Peepos por la ciudad.
