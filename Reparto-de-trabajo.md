@@ -12,3 +12,6 @@
 * Gaspar: Menú del juego con foto del nivel. Sonidos de objetos en el nivel1 y musica de fondo. Efectos de postprocesado.
 * Jonathan: Moviviento infinito de las nubes. Actualizada versión de Oculus. Monedas que se cogen después de tenerlas un rato en la mano. Intento de añadir la conducción a Oculus.
 * Daniel: Modelado del PeepoCar, y modelado y animación del Peepo. Retrovisores del PeepoCar que reflejan y giro del volante con la dirección. Intento de añadir la conducción a Oculus.
+# Sprint 5
+* Isma: Diálogos del nivel 1, interacción con el examinador, optimización del nivel 2 y retoques visuales.
+* Kitos: Retoques visuales en el nivel 1 y 2.
