@@ -8,7 +8,7 @@ Este primer es el que más libertad le da al jugador, puede explorar el escenari
 ![Punto inicial nivel](img/Niveles/nivel1_1.PNG)
 
 ## Carreteras y obstáculos
-En la primera parte del mapa encontramos dos carreteras por las que circulan coches a gran velocidad que deberemos esquivar al cruzar para llegar a la parte del lago. Los coches se van generando con intervalos aleatorios y siguiendo el sentido de la carretera a la que pertenecen. Existen carreteras de un carril en cada dirección y carreteras de doble carril para cada dirección.
+En la primera parte del mapa encontramos dos carreteras por las que circulan coches a gran velocidad que deberemos esquivar al cruzar para llegar a la parte del lago. Se ha creado un script [Generador.cs](../tree/main/PeepoVRoad/Assets/Scripts/Generador.cs) genérico para utilizarlo en los coches y las barcas. Los coches se van generando con intervalos aleatorios y siguiendo el sentido de la carretera a la que pertenecen. Existen carreteras de un carril en cada dirección y carreteras de doble carril para cada dirección.
 
 ![Alrededores](img/Niveles/nivel1_2.PNG)
 
