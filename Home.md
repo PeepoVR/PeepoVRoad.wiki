@@ -8,21 +8,33 @@
 * Marcos Caraduje Martínez
 
 # Controles
+## Teclado
+### Caminando
+* **Moverse:** wasd
+* **Saltar:** Espacio
 
-## Caminando
+### Coche
+* **Girar:** Derecha D, Izquierda A
+* **Acelerar:** W
+* **Frenar:** S o Espacio
+
+## Mando
+### Caminando
 * **Moverse:** Joystick izquierdo
-* **Saltar:** Controlador derecho botón A
-## Coche
-* **Girar:** Joystick izquierdo
-* **Acelerar:** Controlador derecho botón B
-* **Frenar:** Controlador derecho botón A
+* **Saltar:** A - X
 
-# Controles Oculus
-## Caminando
+### Coche
+* **Girar:** Joystick izquierdo
+* **Acelerar:** Gatillo derecho RT - R2
+* **Frenar:** Gatillo izquiero LT - L2
+
+## Oculus
+### Caminando
 * **Moverse:** Joystick izquierdo
 * **Saltar:** Controlador derecho botón A
 * **Agarrar objecto:** Gatillos laterales
-## Coche
+
+### Coche
 * **Girar:** Joystick izquierdo
 * **Acelerar:** Gatillos lateral derecho
 * **Frenar:** Controlador lateral izquierdo
