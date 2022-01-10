@@ -16,3 +16,4 @@
 * Isma: Diálogos del nivel 1, interacción con el examinador, optimización del nivel 2 y retoques visuales.
 * Kitos: Retoques visuales en el nivel 1 y 2.
 * Moisés: Movimiento de Peepos por la ciudad.
+* Jonathan: conducción nivel 2 finalizada, contador de monedas recogidas.
