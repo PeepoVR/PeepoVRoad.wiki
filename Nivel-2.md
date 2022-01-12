@@ -5,6 +5,10 @@ El nivel 2 tiene lugar en la peepoCity, aquí tendras que esquivar a los peatone
 
 ![Ciudad alrededores](img/Niveles/peepoCity2.PNG)
 
+## Peatones añadidos!
+¡Ya puedes atropellar a los peepos! Esquivalos para sacar el ansiado carnet de conducir, si atropellas a dos te suspenden. (Lo normal sería con 1 atropello, pero el examinador está muy basado)
+![Peatones](img/Niveles/ciudadPeatones.PNG)
+![Peatones 2](img/Niveles/peatones.PNG)
 ## Detalles de la ciudad
 Ahora que ya estan los peepos la ciudad se siente mas viva, tambien se cambiaron los bordillos para que sean mas realistas, se añadieron posters por la ciudad como easter-egg.
 ![Posters por la ciudad](img/Niveles/poster.PNG)
