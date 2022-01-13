@@ -24,4 +24,4 @@ Para llevar los modelos a Unity se han exportado los objetos en blender en un fb
 Para exportar algunas texturas, que han sido creadas proceduralmente en Blender, se ha hecho un bake del color a una imagen y posteriormente aplicada en Unity como textura.
 
 ## LOD
-En blender se han exportado partes con mas vértices del Peepo con varios LOD, para mejorar el rendimiento en la versión móvil y web. Posteriormente se han configurado en los prefabs de Peepos, para que se ajuste el LOD automáticamente según la distancia a la que se visualice el Peepo.
+En blender se han exportado las partes del Peepo con mas vértices con varios LOD, para mejorar el rendimiento en la versión móvil y web. Posteriormente se han configurado en los prefabs de Peepos, para que se ajuste el LOD automáticamente según la distancia a la que se visualice el Peepo.
