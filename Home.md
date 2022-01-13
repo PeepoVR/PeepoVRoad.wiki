@@ -21,7 +21,7 @@
 ## Mando
 ### Caminando
 * **Moverse:** Joystick izquierdo
-* **Saltar:** A - X
+* **Saltar:** A - X - O
 
 ### Coche
 * **Girar:** Joystick izquierdo

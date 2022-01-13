@@ -17,3 +17,8 @@
 * Kitos: Retoques visuales en el nivel 1 y 2.
 * Moisés: Movimiento de Peepos por la ciudad.
 * Jonathan: conducción nivel 2 finalizada, contador de monedas recogidas, actualización nivel 1 y 2 en oculus.
+* Daniel:
+    * PeepoCar: Marcha atrás, sonidos y arreglo del PeepoCar en VR.
+    * Peepos: Importación y configuración de Peepos en Unity. Atropellar Peepos con el Peepo Car.
+    * Nivel 1: Rotación de monedas y arreglo de las barcas para que arrastren al jugador.
+    * Nivel 2: Funcionalidad aprobar / suspender el examen, pantalla de aviso de aprobado / suspenso.
